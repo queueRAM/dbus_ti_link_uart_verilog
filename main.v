@@ -112,7 +112,6 @@ module main (
 `ifdef uartmirror
 		output o_auxrx, o_auxtx, o_auxcts, o_auxrts, //uart mirror for debug
 `endif
-		output o_sleeve, //dbus sleeve. Permanently driven LOW.
 		output o_full, //debug uart buffer full
 		output o_nearfull, //debug uart buffer full or near
 		output o_dbusbusy, //debug dbus is busy
@@ -186,7 +185,6 @@ module main (
     assign o_dbusbusy = w_dbusbusy;
 	assign o_nearfull = w_uartnearfull;
 `endif
-	assign o_sleeve = 1'b0;
 	assign w_rx = i_rx;
 	assign o_tx = w_tx;
 `ifdef hwflow

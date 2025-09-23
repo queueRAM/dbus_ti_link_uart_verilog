@@ -1,3 +1,5 @@
+synth = ice40
+pnr = ice40
 programmer = iceprog
 pcf = boards/icestick/icestick.pcf
 chip = hx1k

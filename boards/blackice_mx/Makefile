@@ -1,3 +1,5 @@
+synth = ice40
+pnr = ice40
 programmer = icecore
 pcf = boards/blackice_mx/blackice_mx.pcf
 chip = hx8k

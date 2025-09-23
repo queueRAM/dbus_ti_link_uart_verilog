@@ -3,6 +3,7 @@
 *.json
 *.txt
 *.bin
+*.fs
 *.log
 *.kate-swp
 *~

@@ -1,3 +1,5 @@
+synth = ice40
+pnr = ice40
 programmer = tinyprog
 pcf = boards/tinyfpga_bx/tinyfpga_bx.pcf
 chip = lp8k

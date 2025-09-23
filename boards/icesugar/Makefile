@@ -1,6 +1,8 @@
 #Tested on icesugar revision 1.5
 #This board does unfortunately not wire RTS/CTS through the stm32.
 #Therefore, no hardware flow control.
+synth = ice40
+pnr = ice40
 programmer = icesprog
 pcf = boards/icesugar/icesugar.pcf
 chip = up5k
